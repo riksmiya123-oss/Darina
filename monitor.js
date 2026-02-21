@@ -9,7 +9,7 @@ const STORAGE_FILE = "notified_ids_2.json"; // ✅ отдельный файл, 
 
 // ====== DISCORD ======
 const DISCORD_WEBHOOK =
-  "https://discord.com/api/webhooks/1466511287914598410/MRNNjznKKpDKW0l6cLG312lUs_j54YbVZHGA0AuEOawXqJR9r--5t7QM37MlVmwBbfBe";
+  "https://discord.com/api/webhooks/1474769159886999624/vktVfguu3toXf-L2CsFGeZ9QAQeE8niAq8kiuFE-lZ3kfSx_st9xXyWi43vjkq9nKnZw";
 
 // ✅ роль для второго сервера (задать в Railway Variables)
 const DISCORD_ROLE_ID = process.env.DISCORD_ROLE_ID;
@@ -154,4 +154,5 @@ async function getComplaints(page) {
 
     await new Promise(r => setTimeout(r, CHECK_INTERVAL));
   }
+
 })();
